@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALMind - Listen Beyond Words</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Sound Wave Background Images -->
+  <div class="sound-wave-bg">
+    <div class="wave-image wave1"></div>
+    <div class="wave-image wave2"></div>
+    <div class="wave-image wave3"></div>
+    <div class="wave-image wave4"></div>
+    <div class="wave-image wave5"></div>
+    <div class="wave-image wave6"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="logo">🧠 ALMIND</div>
+  </header>
+
+  <section class="hero">
+    <h2>Listen Beyond Words.</h2>
+    <p>ALMind brings together speech and non-speech recognition to achieve true audio comprehension.</p>
+    <button class="explore-btn">Explore the Model</button>
+  </section>
+
+  <section class="import-section">
+    <h3>Import MP3 Files</h3>
+    <div class="import-container">
+      <div class="drag-box" id="dropZone">
+        <div class="upload-icon">📤</div>
+        <p>Drag & Drop MP3 files here</p>
+        <span class="file-info">or click to browse</span>
+      </div>
+      <div class="sound-box">
+        <button class="sound-btn">🔊 Preview Audio</button>
+        <audio id="audioPlayer" controls style="display:none;"></audio>
+      </div>
+    </div>
+    
+    <div class="file-info-display" id="fileInfo" style="display: none;">
+      <h4>📋 File Information</h4>
+      <div class="file-details">
+        <p><strong>File Name:</strong> <span id="fileName"></span></p>
+        <p><strong>File Size:</strong> <span id="fileSize"></span></p>
+        <p><strong>File Type:</strong> <span id="fileType"></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="training-section">
+    <h3>Transcript & Model Training</h3>
+    <div class="training-controls">
+      <button class="start-btn" id="startBtn">Start the Training</button>
+      <button class="stop-btn" id="stopBtn">⏸ Stop/Pause</button>
+    </div>
+    <div class="transcript">
+      <button class="transcript-btn">Transcript of The Audio</button>
+    </div>
+
+    <div class="split-container">
+      <div class="speech-part">Speech Part</div>
+      <div class="non-speech-part">Non Speech Part</div>
+    </div>
+
+    <button class="outcome-btn">Outcome of the audio</button>
+
+    <div class="desc-box">
+      Which activity works on the background — this section displays it with the main speaker and auxiliary speaker and also with non-speech voice.
+    </div>
+  </section>
+
+  <section class="graph-section">
+    <h3>Graphical Representation of Speech and Non-Speech Voice</h3>
+    <canvas id="voiceGraph"></canvas>
+  </section>
+
+  <footer>
+    <p>© 2025 ALMind | 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
